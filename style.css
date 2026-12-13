@@ -100,21 +100,19 @@ body{overflow-x:hidden}
 .door.gift .face .giftbow{position:absolute;bottom: 10px;width:104px;height:auto;z-index:3;transition:transform 1s ease-in .2s,opacity .8s ease-in .4s}
 .door.gift:is(.unwrap,.open) .face .giftbow{transform:translateY(-80px) rotate(40deg) scale(1.2);opacity:0}
 
-.door[data-n="15"] .face .num{position:absolute;top:90px;left:76px}
-.door[data-n="21"] .face .num{position:absolute;bottom:60px;left:129px}
-.door[data-n="22"] .face .num{position:absolute;bottom:5px;left:124px}
-.door[data-n="20"] .face .num{position:absolute;top:80px;left:76px}
-.door[data-n="13"] .face .num{position:absolute;bottom:-5px;left:170px}
-.door[data-n="23"] .face .num{position:absolute;bottom:-5px;left:170px}
-.door[data-n="17"] .face .num{position:absolute;bottom:5px;left:74px}
-.door[data-n="19"] .face .num{position:absolute;bottom:5px;left:74px}
-.door[data-n="24"] .face .num{position:absolute;top:150px;left:79px}
+.door[data-n="15"] .face .num{position:absolute;top:50%;left:50%}
+.door[data-n="21"] .face .num{position:absolute;bottom:30%;left:85%}
+.door[data-n="22"] .face .num{position:absolute;bottom:2%;left:75%}
+.door[data-n="20"] .face .num{position:absolute;top:45%;left:50%}
+.door[data-n="13"] .face .num{position:absolute;bottom:-1%;left:50%}
+.door[data-n="23"] .face .num{position:absolute;bottom:-1%;left:50%}
+.door[data-n="17"] .face .num{position:absolute;bottom:1%;left:50%}
+.door[data-n="19"] .face .num{position:absolute;bottom:1%;left:50%}
+.door[data-n="24"] .face .num{position:absolute;top:80%;left:50%}
 
 .door[data-n="14"] .face .num,
 .door[data-n="16"] .face .num,
-.door[data-n="18"] .face .num{position:absolute;bottom:70px;left:78px}
-
-.door[data-n="23"] .num{position:absolute;bottom:8px;left:70%;transform:translateX(-50%)}
+.door[data-n="18"] .face .num{position:absolute;bottom:1%;left:50%}
 
 /*christmas door shows */
 .card .n{display:none}
